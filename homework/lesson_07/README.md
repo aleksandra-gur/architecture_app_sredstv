@@ -61,32 +61,18 @@
 
 ---
 
+
 ## Часть 2. Схема
 
-flowchart TB
-    CPU["CPU<br/>Процессор"]
-    PCIe["Интерфейс PCI-E"]
-    GPU["GPU<br/>Графический процессор"]
-    BUS["Шина памяти"]
-    VRAM["VRAM<br/>Видеопамять"]
-    OUT["Разъёмы вывода<br/>HDMI / DisplayPort"]
-    MON["Монитор"]
-
-    CPU -->|Шина PCIe| PCIe
-    PCIe --> GPU
-    GPU <--> BUS
-    BUS <--> VRAM
-    GPU --> OUT
-    OUT --> MON
-
-    style CPU fill:#dceafe,stroke:#4776b8,color:#172b4d
-    style GPU fill:#dceafe,stroke:#4776b8,color:#172b4d
-    style VRAM fill:#e2f3e8,stroke:#43875a,color:#173d25
-    style BUS fill:#fff0d5,stroke:#c28a32,color:#553b12
-    style PCIe fill:#f0e5ff,stroke:#8755b5,color:#35204d
-    style OUT fill:#f0e5ff,stroke:#8755b5,color:#35204d
-    style MON fill:#e2f3e8,stroke:#43875a,color:#173d25
-
+```mermaid
+flowchart TD
+    A[CPU — процессор] -->|PCI-E| B[Интерфейс PCI-E]
+    B --> C[GPU — графический процессор]
+    C <--> D[Шина памяти]
+    D <--> E[VRAM — видеопамять]
+    C --> F[Разъёмы вывода]
+    F --> G[Монитор]
+```
 
 ---
 
