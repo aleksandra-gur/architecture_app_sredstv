@@ -1,0 +1,1 @@
+# architecture_app_sredstv
