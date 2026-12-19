@@ -2,7 +2,7 @@
 
 Учебные материалы по дисциплине «Архитектура аппаратных средств».
 
-## Материалы
+## Интерактивные конспекты и практикумы
 
 - [Аппаратная виртуализация](Аппаратная%20виртуализация.html) — интерактивный конспект.
 - [Аппаратная диагностика](Аппаратная%20диагностика/аппаратная%20диагностика.md) — теория и практикум.
@@ -10,8 +10,17 @@
 - [Основы Arduino](10%20Сбор%20телеметрии%20на%20микроконтроллере/база%20arduino.html) — учебный материал по микроконтроллерам.
 - [Сбор телеметрии](10%20Сбор%20телеметрии%20на%20микроконтроллере/телеметрия.html) — работа с данными датчиков и передачей результатов.
 
-## Презентации
+## Презентации из исходного раздела
 
-Исходная папка с теорией также содержит презентации в форматах PPT и PPTX. В этой копии они пока не перенесены; ссылки на оригиналы доступны в [исходном разделе Theory](https://github.com/nikaxzzl/Hardware_Architecture/tree/main/Theory).
+Файлы презентаций доступны по ссылкам на оригинальные материалы:
 
-Материалы взяты из открытого учебного репозитория [nikaxzzl/Hardware_Architecture](https://github.com/nikaxzzl/Hardware_Architecture) и размещены здесь для учебного использования.
+- [Аппаратная виртуализация.pptx](https://github.com/nikaxzzl/Hardware_Architecture/blob/main/Theory/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pptx)
+- [Ввод вывод и интерфейсы.pptx](https://github.com/nikaxzzl/Hardware_Architecture/blob/main/Theory/%D0%92%D0%B2%D0%BE%D0%B4%20%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%20%D0%B8%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B.pptx)
+- [Микроконтроллеры.pptx](https://github.com/nikaxzzl/Hardware_Architecture/blob/main/Theory/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B.pptx)
+- [Интерфейсы.ppt](https://github.com/nikaxzzl/Hardware_Architecture/blob/main/Theory/%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B.ppt)
+
+*Презентации пока оставлены ссылками на исходный репозиторий: через доступное подключение GitHub удалось перенести текстовые и HTML-файлы, но не бинарные файлы PPT/PPTX.*
+
+## Источник
+
+Материалы взяты из открытого учебного репозитория [nikaxzzl/Hardware_Architecture](https://github.com/nikaxzzl/Hardware_Architecture/tree/main/Theory).
